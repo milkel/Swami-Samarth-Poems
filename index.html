@@ -1,0 +1,201 @@
+!DOCTYPE html>
+<html lang="mr">
+<head>
+    <!-- Sets the character encoding to UTF-8 to correctly display Marathi characters. -->
+    <meta charset="UTF-8">
+    <!-- Ensures the page is responsive and looks good on all devices. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>श्री स्वामी समर्थ कविता </title>
+    <!-- Loads the Inter font for general text and a Marathi-friendly font from Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Includes Tailwind CSS for easy styling. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              marathi: ['"Baloo Bhaijaan 2"', 'cursive'], // A friendly, readable font for Marathi
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      /* Hides all pages by default except the home page */
+      .page {
+        display: none;
+      }
+      #home-page {
+        display: block;
+      }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans p-6 md:p-12 min-h-screen flex items-center justify-center">
+
+    <!-- Main content container. -->
+    <main class="w-full max-w-2xl bg-white p-8 md:p-12 rounded-3xl shadow-2xl border border-slate-200">
+        
+        <!-- Home Page Content -->
+        <div id="home-page" class="page">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-center text-indigo-600 mb-6 font-marathi">
+                श्री स्वामी समर्थ कविता
+            </h1>
+
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-center text-slate-700 mb-2 font-marathi">
+                    वर्णन
+                </h2>
+                <p class="text-base md:text-lg text-center text-slate-600 font-marathi italic">
+                    येथे तुम्ही स्वामी समर्थांबद्दल आणि त्यांच्या कवितांबद्दल माहिती देऊ शकता.
+                </p>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-center text-slate-700 mb-4 font-marathi">
+                    कवितांची यादी
+                </h2>
+                <ul class="space-y-2 text-center">
+                    <li>
+                        <a href="#poem-page-1" class="page-link text-indigo-500 hover:text-indigo-700 hover:underline text-lg md:text-xl font-marathi">
+                            सद्गुरूंचे स्मरण
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#poem-page-2" class="page-link text-indigo-500 hover:text-indigo-700 hover:underline text-lg md:text-xl font-marathi">
+                            भक्तीचा मार्ग
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#poem-page-3" class="page-link text-indigo-500 hover:text-indigo-700 hover:underline text-lg md:text-xl font-marathi">
+                            आत्मज्ञान
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Poem Page 1 Content -->
+        <div id="poem-page-1" class="page">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-center text-indigo-600 mb-6 font-marathi">
+                सद्गुरूंचे स्मरण
+            </h1>
+            <div class="text-base md:text-lg text-slate-700 space-y-4 font-marathi">
+                <p>
+                    स्वामी समर्थांचे रूप मनी,
+                    ध्यास त्यांचे हृदयी,
+                    सद्गुरूंचे स्मरण करता,
+                    जीवन होते धन्य.
+                </p>
+                <p>
+                    त्यांच्या कृपेने मिळते ज्ञान,
+                    दूर होते अज्ञान,
+                    भक्तीने भरलेले मन,
+                    पावते मोक्ष आणि शांती.
+                </p>
+                <p>
+                    ही कविता सद्गुरूंच्या स्मरणासाठी आहे.
+                </p>
+            </div>
+            <a href="#home-page" class="page-link mt-8 block text-center text-indigo-500 hover:text-indigo-700 hover:underline font-marathi">
+                &larr; परत यादीवर
+            </a>
+        </div>
+
+        <!-- Poem Page 2 Content -->
+        <div id="poem-page-2" class="page">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-center text-indigo-600 mb-6 font-marathi">
+                भक्तीचा मार्ग
+            </h1>
+            <div class="text-base md:text-lg text-slate-700 space-y-4 font-marathi">
+                <p>
+                    भक्तीचा मार्ग सोपा,
+                    त्यामध्ये नाही गर्व,
+                    नामस्मरण करता,
+                    मिळते शांतीचा अनुभव.
+                </p>
+                <p>
+                    स्वामींच्या चरणी लीन व्हा,
+                    अहंकार दूर ठेवा,
+                    हीच आहे खरी भक्ती,
+                    जेणेकरून परमार्थ साधा.
+                </p>
+                <p>
+                    ही कविता भक्तीच्या मार्गावर प्रकाश टाकते.
+                </p>
+            </div>
+            <a href="#home-page" class="page-link mt-8 block text-center text-indigo-500 hover:text-indigo-700 hover:underline font-marathi">
+                &larr; परत यादीवर
+            </a>
+        </div>
+
+        <!-- Poem Page 3 Content -->
+        <div id="poem-page-3" class="page">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-center text-indigo-600 mb-6 font-marathi">
+                आत्मज्ञान
+            </h1>
+            <div class="text-base md:text-lg text-slate-700 space-y-4 font-marathi">
+                <p>
+                    आत्मज्ञान मिळवण्याकरिता,
+                    ध्यानधारणा आवश्यक,
+                    सद्गुरूंच्या कृपेने,
+                    जीवन होते सार्थक.
+                </p>
+                <p>
+                    मी कोण आहे हे जाणून घे,
+                    माझ्या आतमध्ये दडलेला देव,
+                    तोच आहे स्वामींचा अंश,
+                    याचे ज्ञान म्हणजे आत्मज्ञान.
+                </p>
+                <p>
+                    ही कविता आत्मज्ञानाबद्दल आहे.
+                </p>
+            </div>
+            <a href="#home-page" class="page-link mt-8 block text-center text-indigo-500 hover:text-indigo-700 hover:underline font-marathi">
+                &larr; परत यादीवर
+            </a>
+        </div>
+        
+    </main>
+
+    <script>
+      // Function to show the selected page and hide others
+      function showPage(pageId) {
+        // Get all elements with the class 'page'
+        const pages = document.querySelectorAll('.page');
+        pages.forEach(page => {
+          page.style.display = 'none';
+        });
+        
+        // Show the page with the matching ID
+        const selectedPage = document.getElementById(pageId);
+        if (selectedPage) {
+          selectedPage.style.display = 'block';
+        }
+      }
+
+      // Add click event listeners to all links with the class 'page-link'
+      document.addEventListener('DOMContentLoaded', () => {
+        const pageLinks = document.querySelectorAll('.page-link');
+        pageLinks.forEach(link => {
+          link.addEventListener('click', (event) => {
+            event.preventDefault(); // Prevent the default link behavior
+            const targetPageId = event.target.getAttribute('href').substring(1); // Get the ID from the href
+            showPage(targetPageId);
+          });
+        });
+
+        // Show the correct page on initial load based on the URL hash
+        const initialPageId = window.location.hash.substring(1) || 'home-page';
+        showPage(initialPageId);
+      });
+    </script>
+
+</body>
+</html>
